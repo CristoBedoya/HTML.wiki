@@ -1,0 +1,18 @@
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BANCO DE BOGOTA</title>
+    <LINK REL="STYLESHEET" HREF="BANCO DE BOGOTA.CSS">
+</head>
+<body>
+    <HEADER>
+        <IMG src="LOGO BANCO DE BOGOTA.png" alt="BANCO DE BOGOTA">
+        <NAV>
+            <ul>
+                <li><a href="#" class="nav-link">PRODUCTOS</a></li> 
+                <li><a href="#" class="nav-link">BANCAS</a></li>
+                <li><a href="#" class="nav-link">ATENCION AL CLIENTE</a></li>
+            </ul>
+        </NAV>
+
